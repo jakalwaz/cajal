@@ -1,0 +1,5 @@
+# How to take a note
+
+See also [[Recurring ideas|Recurring ideas]], [[Things to look up|Things to look up]], [[Index|Index]], [[Night trains/The Corvane sleeper|The Corvane sleeper]], [[Tidal cartography/Ink recipes for charts|Ink recipes for charts]], [[Tidal cartography/Lead line soundings|Lead line soundings]], [[Natural dyes/Madder|Madder]], [[Bell founding/Cracked tenor of Aldmoor|Cracked tenor of Aldmoor]].
+
+This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. 

@@ -1,0 +1,5 @@
+# Keeper Odalys Brandt, open questions
+
+See also [[Lighthouses of Orrin/Keeper Odalys Brandt|Keeper Odalys Brandt]], [[Lighthouses of Orrin/Grey Pillar Rock 1861|Grey Pillar Rock 1861]].
+
+This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. 

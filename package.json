@@ -1,0 +1,30 @@
+{
+	"name": "cajal",
+	"version": "1.0.0",
+	"description": "Draw your Obsidian vault as a brain in ink.",
+	"main": "main.js",
+	"type": "module",
+	"license": "MIT",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc --noEmit && node esbuild.config.mjs production",
+		"lint": "eslint src",
+		"typecheck": "tsc --noEmit",
+		"test": "node esbuild.config.mjs test && node --test test/.out/core.test.mjs",
+		"demo": "node tools/make-vault.mjs && node esbuild.config.mjs demo",
+		"shoot": "npm run demo && node tools/shoot.mjs",
+		"smoke": "npm run build && node tools/smoke.mjs",
+		"bench": "npm run demo && node tools/bench.mjs",
+		"grow-brain": "node tools/grow-brain.mjs"
+	},
+	"devDependencies": {
+		"@types/node": "^26.6.12",
+		"esbuild": "^0.28.2",
+		"eslint": "^9.39.5",
+		"eslint-plugin-obsidianmd": "^0.4.2",
+		"obsidian": "^1.16.0",
+		"playwright-core": "^1.66.1",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.77.0"
+	}
+}

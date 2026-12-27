@@ -1,0 +1,132 @@
+.cajal-view.view-content { padding: 0; overflow: hidden; }
+
+.cajal {
+	--cajal-paper: #e2d3b0;
+	--cajal-ink: #1c1511;
+	--cajal-quiet: #5d4a35;
+	--cajal-rule: rgb(28 21 17 / 0.35);
+	--cajal-face: "Cajal Old Standard", "Old Standard TT", "Palatino Linotype", Palatino, Georgia, serif;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	padding: 0;
+	overflow: hidden;
+	background: var(--cajal-paper);
+	color: var(--cajal-ink);
+	font-family: var(--cajal-face);
+	font-size: 15px;
+	line-height: 1.35;
+}
+
+.cajal.is-dark {
+	--cajal-paper: #1a1d1c;
+	--cajal-ink: #ece6d3;
+	--cajal-quiet: #aaa48f;
+	--cajal-rule: rgb(236 230 211 / 0.3);
+}
+
+.cajal .cajal-bar {
+	display: flex;
+	flex: none;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 18px;
+	padding: 7px 16px;
+	border-bottom: 1px solid var(--cajal-rule);
+}
+
+.cajal .cajal-find {
+	position: relative;
+	flex: 1 1 150px;
+	max-width: 260px;
+}
+
+.cajal .cajal-search,
+.cajal .cajal-regions {
+	box-sizing: border-box;
+	height: 28px;
+	margin: 0;
+	padding: 0 2px;
+	border: 0;
+	border-bottom: 1px solid var(--cajal-rule);
+	border-radius: 0;
+	outline: none;
+	background-color: transparent;
+	box-shadow: none;
+	color: inherit;
+	font: inherit;
+}
+
+.cajal .cajal-search { width: 100%; }
+.cajal .cajal-search::placeholder { color: var(--cajal-quiet); font-style: italic; opacity: 1; }
+.cajal .cajal-regions { max-width: 190px; padding-right: 20px; text-overflow: ellipsis; }
+.cajal .cajal-regions option { background: var(--cajal-paper); color: var(--cajal-ink); }
+
+.cajal .cajal-results {
+	position: absolute;
+	z-index: 3;
+	top: 100%;
+	right: 0;
+	left: 0;
+	min-width: 220px;
+	padding: 4px 0;
+	border: 1px solid var(--cajal-ink);
+	border-top: 0;
+	background: var(--cajal-paper);
+}
+
+.cajal .cajal-result { padding: 4px 10px; cursor: pointer; }
+.cajal .cajal-result[aria-selected="true"],
+.cajal .cajal-result:not(.is-none):hover { background: var(--cajal-ink); color: var(--cajal-paper); }
+.cajal .cajal-result.is-none { color: var(--cajal-quiet); font-style: italic; cursor: default; }
+
+.cajal button {
+	height: auto;
+	margin: 0;
+	padding: 3px 0;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	box-shadow: none;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+}
+
+.cajal .cajal-button { white-space: nowrap; }
+.cajal .cajal-button:hover,
+.cajal .cajal-ok:hover,
+.cajal .cajal-fading:hover .cajal-fading-name,
+.cajal .cajal-button[aria-pressed="true"] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+.cajal :is(button, select, input):focus-visible { outline: 2px solid var(--cajal-ink); outline-offset: 2px; }
+
+.cajal .cajal-plate { position: relative; flex: 1 1 0; min-height: 0; }
+.cajal .cajal-canvas { position: absolute; inset: 0; width: 100%; height: 100%; outline: none; cursor: grab; touch-action: none; }
+.cajal .cajal-canvas:active { cursor: grabbing; }
+.cajal .cajal-canvas.is-pointing { cursor: pointer; }
+.cajal .cajal-canvas:focus-visible { outline: 2px dotted var(--cajal-ink); outline-offset: -7px; }
+
+.cajal .cajal-margin { position: absolute; z-index: 1; bottom: 32px; left: 34px; width: min(232px, 24%); }
+.cajal .cajal-margin[hidden],
+.cajal .cajal-results[hidden] { display: none; }
+.cajal .cajal-margin-title { padding-bottom: 3px; border-bottom: 1px solid var(--cajal-rule); font-size: 16px; font-style: italic; }
+.cajal .cajal-margin-note { margin: 8px 0 0; color: var(--cajal-quiet); font-size: 13px; line-height: 1.4; }
+.cajal .cajal-ok { color: var(--cajal-ink); text-decoration: underline; text-underline-offset: 3px; }
+
+.cajal .cajal-fading { display: flex; flex-direction: column; align-items: flex-start; width: 100%; padding: 5px 0 1px; text-align: left; white-space: normal; }
+.cajal .cajal-fading-name { overflow: hidden; max-width: 100%; text-overflow: ellipsis; white-space: nowrap; }
+.cajal .cajal-fading-why { color: var(--cajal-quiet); font-size: 12.5px; line-height: 1.2; }
+
+.cajal.is-local .cajal-margin { display: none; }
+.cajal button:disabled, .cajal select:disabled { opacity: 0.5; cursor: default; }
+.cajal:not(.is-narrow) .cajal-margin.is-afloat { bottom: 24px; left: 24px; padding: 9px 12px 10px; border: 1px solid var(--cajal-rule); background: var(--cajal-paper); }
+.cajal.is-narrow { font-size: 14px; }
+.cajal.is-narrow .cajal-bar { gap: 3px 12px; padding: 5px 12px; }
+.cajal.is-narrow .cajal-find { flex-basis: 90px; }
+.cajal.is-narrow .cajal-regions { flex: 1 1 110px; min-width: 0; }
+.cajal.is-narrow .cajal-fading:nth-of-type(n + 4) { display: none; }
+.cajal.is-narrow .cajal-margin { position: static; flex: none; box-sizing: border-box; width: auto; max-height: 34%; overflow-y: auto; padding: 8px 16px 10px; border-top: 1px solid var(--cajal-rule); }
+
+.cajal .cajal-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

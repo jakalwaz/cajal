@@ -1,0 +1,5 @@
+# Winter cluster, log
+
+See also [[Apiary/Winter cluster|Winter cluster]], [[Apiary/Swarm season|Swarm season]].
+
+This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. 

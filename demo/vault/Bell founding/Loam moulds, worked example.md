@@ -1,0 +1,5 @@
+# Loam moulds, worked example
+
+See also [[Bell founding/Loam moulds|Loam moulds]], [[Bell founding/Tin and copper ratios|Tin and copper ratios]], [[Bell founding/Hum note and tierce|Hum note and tierce]], [[Recurring ideas|Recurring ideas]].
+
+This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. 

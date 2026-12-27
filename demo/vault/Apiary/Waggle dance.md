@@ -1,0 +1,5 @@
+# Waggle dance
+
+See also [[Apiary/Wax moth|Wax moth]], [[Apiary/Swarm season|Swarm season]], [[Apiary/Queen marking|Queen marking]], [[Reading/The Patience of Tides|The Patience of Tides]].
+
+This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. This note belongs to an invented vault used to demonstrate Cajal. 

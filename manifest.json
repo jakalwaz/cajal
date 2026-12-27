@@ -1,0 +1,9 @@
+{
+	"id": "cajal",
+	"name": "Cajal",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.0",
+	"description": "Draw your vault as a brain in ink. Every note is a neuron that darkens as you read it and fades to pencil when you do not.",
+	"author": "Jak Alwaz",
+	"isDesktopOnly": true
+}
